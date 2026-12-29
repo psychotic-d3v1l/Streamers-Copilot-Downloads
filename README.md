@@ -1,2 +1,2 @@
 # Streamers-Copilot-Downloads
-Free streaming assistant for Windows. Download the latest version here.
+Your streaming assistant for Windows. OBS, chat from Twitch, YouTube, Kick and TikTok, music, voice control and a talking desktop pet, all from one dashboard.
